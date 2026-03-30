@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+httpx
+pydantic-settings
+python-multipart
+python-dotenv
+xhtml2pdf
+pandas
+openpyxl
+websockets

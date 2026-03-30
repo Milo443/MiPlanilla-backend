@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project specific
+archivos/debug/
+archivos/logs/
+archivos/scraper/
+*.html
+*.log
+debug_*.html
+last_*.html
+scraper_resultado_*.xlsx
+resultado_masivo_*.xlsx
+
+# IDE
+.vscode/
+.idea/
